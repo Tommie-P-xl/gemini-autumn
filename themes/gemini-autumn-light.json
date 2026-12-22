@@ -1,0 +1,62 @@
+{
+  "id": "gemini-autumn-light",
+  "label": "Gemini Autumn",
+  "mode": "light",
+  "seeds": {
+    "background": "#fbf7f2",
+    "foreground": "#2b1c3a",
+    "primary": "#6248c7",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#6b3fa0",
+    "sidebar": "#ece4f8",
+    "card": "#fffdf9",
+    "homeGlow": "#fac53236",
+    "border": "#6248c730",
+    "cardBorder": "#c98c1033",
+    "link": "#2b6cb0",
+    "success": "#1f7a5a",
+    "warning": "#9e6200",
+    "error": "#b83260",
+    "sidebarStrong": "#e2d7f2",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#6248c754",
+    "cardBorderStrong": "#b0760c55"
+  },
+  "syntax": {
+    "comment": "#6f6285",
+    "punctuation": "#5a4c70",
+    "property": "#245ea3",
+    "deleted": "#b83260",
+    "inserted": "#1d7354",
+    "tag": "#9c3078",
+    "constant": "#9e6200",
+    "number": "#a85212",
+    "string": "#1f6f52",
+    "attrName": "#8c5700",
+    "builtin": "#5d3ec4",
+    "operator": "#8e3a7f",
+    "variable": "#2b1c3a",
+    "attrValue": "#8a5200",
+    "keyword": "#6248c7",
+    "function": "#245ea3",
+    "className": "#945b00",
+    "regex": "#a62d5b"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

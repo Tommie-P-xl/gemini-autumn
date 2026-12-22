@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <!-- Vertical starlight gradient hairlines flanking the reading column -->
+    <linearGradient id="colRailLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9e8df8" stop-opacity="0"/>
+      <stop offset="8%" stop-color="#9e8df8" stop-opacity="0.52"/>
+      <stop offset="50%" stop-color="#d296cf" stop-opacity="0.28"/>
+      <stop offset="92%" stop-color="#fac532" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fac532" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="colRailRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fac532" stop-opacity="0"/>
+      <stop offset="8%" stop-color="#fac532" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#d296cf" stop-opacity="0.28"/>
+      <stop offset="92%" stop-color="#9e8df8" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#9e8df8" stop-opacity="0"/>
+    </linearGradient>
+    <path id="colStar" d="M0 -8 C1.0 -2.4 2.4 -1.0 8 0 C2.4 1.0 1.0 2.4 0 8 C-1.0 2.4 -2.4 1.0 -8 0 C-2.4 -1.0 -1.0 -2.4 0 -8 Z"/>
+  </defs>
+
+  <style>
+    @keyframes colPulse {
+      0%, 100% { opacity: 0.34; transform: scale(0.92); }
+      50%      { opacity: 0.78; transform: scale(1.10); }
+    }
+    .cp  { transform-box: fill-box; transform-origin: center; animation: colPulse 5.8s ease-in-out infinite; }
+    .cp2 { transform-box: fill-box; transform-origin: center; animation: colPulse 7.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .cp, .cp2 { animation: none; opacity: 0.45; }
+    }
+  </style>
+
+  <!-- Stretch-safe edge rails (rect avoids zero-width objectBoundingBox gradient collapse on vertical <line>) -->
+  <rect x="8.4" y="4%" width="1.2" height="92%" fill="url(#colRailLeft)"/>
+  <svg x="100%" y="0" width="1" height="100%" overflow="visible">
+    <rect x="-9.6" y="4%" width="1.2" height="92%" fill="url(#colRailRight)"/>
+  </svg>
+
+  <!-- Top-left Gemini violet corner bracket + star -->
+  <g transform="translate(9,24)">
+    <path d="M0 30 L0 0 L30 0" fill="none" stroke="#9e8df8" stroke-width="1.3" stroke-opacity="0.46" stroke-linecap="round"/>
+    <use href="#colStar" fill="#ad7ffa" class="cp"/>
+    <path d="M26 -3 L29 0 L26 3 L23 0 Z" fill="#fac532" opacity="0.55"/>
+  </g>
+
+  <!-- Top-right ginkgo gold corner bracket + star -->
+  <svg x="100%" y="0" width="1" height="1" overflow="visible">
+    <g transform="translate(-9,24)">
+      <path d="M0 30 L0 0 L-30 0" fill="none" stroke="#fac532" stroke-width="1.3" stroke-opacity="0.44" stroke-linecap="round"/>
+      <use href="#colStar" fill="#fac532" class="cp2" style="animation-delay:-2.1s"/>
+      <path d="M-26 -3 L-29 0 L-26 3 L-23 0 Z" fill="#ad7ffa" opacity="0.55"/>
+    </g>
+  </svg>
+
+  <!-- Bottom-left ginkgo gold corner bracket + star -->
+  <svg x="0" y="100%" width="1" height="1" overflow="visible">
+    <g transform="translate(9,-24)">
+      <path d="M0 -30 L0 0 L30 0" fill="none" stroke="#fac532" stroke-width="1.3" stroke-opacity="0.42" stroke-linecap="round"/>
+      <use href="#colStar" fill="#fac532" class="cp" style="animation-delay:-3.4s"/>
+    </g>
+  </svg>
+
+  <!-- Bottom-right Gemini violet corner bracket + star -->
+  <svg x="100%" y="100%" width="1" height="1" overflow="visible">
+    <g transform="translate(-9,-24)">
+      <path d="M0 -30 L0 0 L-30 0" fill="none" stroke="#9e8df8" stroke-width="1.3" stroke-opacity="0.44" stroke-linecap="round"/>
+      <use href="#colStar" fill="#ad7ffa" class="cp2" style="animation-delay:-1.2s"/>
+    </g>
+  </svg>
+
+  <!-- Subtle mid-margin celestial diamond ticks -->
+  <svg x="0" y="34%" width="1" height="1" overflow="visible">
+    <g transform="translate(9,0)"><use href="#colStar" fill="#d296cf" transform="scale(0.86)" opacity="0.62"/></g>
+  </svg>
+  <svg x="0" y="68%" width="1" height="1" overflow="visible">
+    <g transform="translate(9,0)"><use href="#colStar" fill="#9ac6f7" transform="scale(0.76)" opacity="0.56"/></g>
+  </svg>
+  <svg x="100%" y="34%" width="1" height="1" overflow="visible">
+    <g transform="translate(-9,0)"><use href="#colStar" fill="#9ac6f7" transform="scale(0.76)" opacity="0.56"/></g>
+  </svg>
+  <svg x="100%" y="68%" width="1" height="1" overflow="visible">
+    <g transform="translate(-9,0)"><use href="#colStar" fill="#d296cf" transform="scale(0.86)" opacity="0.62"/></g>
+  </svg>
+</svg>
